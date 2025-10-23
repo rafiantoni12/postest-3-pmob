@@ -1,12 +1,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     package="com.example.post273">
 
     <application
         android:allowBackup="true"
         android:label="postest"
-        android:theme="@style/Theme.RegisterApp">
-        <activity android:name=".ResultActivity" />
-        <activity android:name=".MainActivity">
+        android:theme="@style/Theme.RegisterApp"
+        tools:ignore="ExtraText">
+        <activity android:name=".ResultActivity" /><![CDATA[
+        ]]><activity android:name=".MainActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
